@@ -1,10 +1,6 @@
 <a name='contents'></a>
 # Contents [#](#contents 'Go To Here')
 
-- [CommonConstants](#T-SGPdotNET-Sgp4-CommonConstants 'SGPdotNET.Sgp4.CommonConstants')
-  - [Omgdot](#F-SGPdotNET-Sgp4-CommonConstants-Omgdot 'SGPdotNET.Sgp4.CommonConstants.Omgdot')
-  - [Xmdot](#F-SGPdotNET-Sgp4-CommonConstants-Xmdot 'SGPdotNET.Sgp4.CommonConstants.Xmdot')
-  - [Xnodot](#F-SGPdotNET-Sgp4-CommonConstants-Xnodot 'SGPdotNET.Sgp4.CommonConstants.Xnodot')
 - [Coordinate](#T-SGPdotNET-Coordinate 'SGPdotNET.Coordinate')
   - [DistanceTo(to)](#M-SGPdotNET-Coordinate-DistanceTo-SGPdotNET-Coordinate- 'SGPdotNET.Coordinate.DistanceTo(SGPdotNET.Coordinate)')
   - [DistanceToRadians(to)](#M-SGPdotNET-Coordinate-DistanceToRadians-SGPdotNET-Coordinate- 'SGPdotNET.Coordinate.DistanceToRadians(SGPdotNET.Coordinate)')
@@ -19,9 +15,6 @@
   - [Position](#P-SGPdotNET-DecayedException-Position 'SGPdotNET.DecayedException.Position')
   - [Time](#P-SGPdotNET-DecayedException-Time 'SGPdotNET.DecayedException.Time')
   - [Velocity](#P-SGPdotNET-DecayedException-Velocity 'SGPdotNET.DecayedException.Velocity')
-- [DeepSpaceConstants](#T-SGPdotNET-Sgp4-DeepSpaceConstants 'SGPdotNET.Sgp4.DeepSpaceConstants')
-  - [ResonanceFlag](#F-SGPdotNET-Sgp4-DeepSpaceConstants-ResonanceFlag 'SGPdotNET.Sgp4.DeepSpaceConstants.ResonanceFlag')
-  - [SynchronousFlag](#F-SGPdotNET-Sgp4-DeepSpaceConstants-SynchronousFlag 'SGPdotNET.Sgp4.DeepSpaceConstants.SynchronousFlag')
 - [EciCoordinate](#T-SGPdotNET-EciCoordinate 'SGPdotNET.EciCoordinate')
   - [#ctor()](#M-SGPdotNET-EciCoordinate-#ctor 'SGPdotNET.EciCoordinate.#ctor')
   - [#ctor(dt,latitude,longitude,altitude)](#M-SGPdotNET-EciCoordinate-#ctor-System-DateTime,System-Double,System-Double,System-Double- 'SGPdotNET.EciCoordinate.#ctor(System.DateTime,System.Double,System.Double,System.Double)')
@@ -189,34 +182,6 @@
 
 <a name='assembly'></a>
 # SGP.NET [#](#assembly 'Go To Here') [=](#contents 'Back To Contents')
-
-<a name='T-SGPdotNET-Sgp4-CommonConstants'></a>
-## CommonConstants [#](#T-SGPdotNET-Sgp4-CommonConstants 'Go To Here') [=](#contents 'Back To Contents')
-
-##### Namespace
-
-SGPdotNET.Sgp4
-
-<a name='F-SGPdotNET-Sgp4-CommonConstants-Omgdot'></a>
-### Omgdot `constants` [#](#F-SGPdotNET-Sgp4-CommonConstants-Omgdot 'Go To Here') [=](#contents 'Back To Contents')
-
-##### Summary
-
-Secular rate of omega (radians/sec)
-
-<a name='F-SGPdotNET-Sgp4-CommonConstants-Xmdot'></a>
-### Xmdot `constants` [#](#F-SGPdotNET-Sgp4-CommonConstants-Xmdot 'Go To Here') [=](#contents 'Back To Contents')
-
-##### Summary
-
-Secular rate of xnode (radians/sec)
-
-<a name='F-SGPdotNET-Sgp4-CommonConstants-Xnodot'></a>
-### Xnodot `constants` [#](#F-SGPdotNET-Sgp4-CommonConstants-Xnodot 'Go To Here') [=](#contents 'Back To Contents')
-
-##### Summary
-
-Secular rate of xnode (radians/sec)
 
 <a name='T-SGPdotNET-Coordinate'></a>
 ## Coordinate [#](#T-SGPdotNET-Coordinate 'Go To Here') [=](#contents 'Back To Contents')
@@ -404,27 +369,6 @@ Time of the event
 ##### Summary
 
 Velocity of the satellite at time
-
-<a name='T-SGPdotNET-Sgp4-DeepSpaceConstants'></a>
-## DeepSpaceConstants [#](#T-SGPdotNET-Sgp4-DeepSpaceConstants 'Go To Here') [=](#contents 'Back To Contents')
-
-##### Namespace
-
-SGPdotNET.Sgp4
-
-<a name='F-SGPdotNET-Sgp4-DeepSpaceConstants-ResonanceFlag'></a>
-### ResonanceFlag `constants` [#](#F-SGPdotNET-Sgp4-DeepSpaceConstants-ResonanceFlag 'Go To Here') [=](#contents 'Back To Contents')
-
-##### Summary
-
-Whether the deep space orbit is geopotential resonance for 12 hour orbits
-
-<a name='F-SGPdotNET-Sgp4-DeepSpaceConstants-SynchronousFlag'></a>
-### SynchronousFlag `constants` [#](#F-SGPdotNET-Sgp4-DeepSpaceConstants-SynchronousFlag 'Go To Here') [=](#contents 'Back To Contents')
-
-##### Summary
-
-Whether the deep space orbit is 24h synchronous resonance
 
 <a name='T-SGPdotNET-EciCoordinate'></a>
 ## EciCoordinate [#](#T-SGPdotNET-EciCoordinate 'Go To Here') [=](#contents 'Back To Contents')
