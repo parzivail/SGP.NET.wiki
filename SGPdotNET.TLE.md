@@ -32,7 +32,7 @@ Methods
 
 ## `LocalTleProvider`
 
-Provides a class to retrieve TLEs from a remote network resource
+Provides a class to retrieve TLEs from a local resource
 ```csharp
 public class SGPdotNET.TLE.LocalTleProvider
     : ITleProvider
