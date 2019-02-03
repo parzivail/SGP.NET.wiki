@@ -1,0 +1,124 @@
+## `Coordinate`
+
+Stores a generic location
+```csharp
+public abstract class SGPdotNET.CoordinateSystem.Coordinate
+
+```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Double` | DistanceTo(`Coordinate` to) | Calculates the Great Circle distance (km) to another coordinate | 
+| `Double` | DistanceToRadians(`Coordinate` to) | Calculates the Great Circle distance (radians) to another geodetic coordinate | 
+| `Double` | GetFootprint() | Calculates the visibility radius (km) of the satellite by which any distances from this position less than the  radius are able to see this position | 
+| `List<Coordinate>` | GetFootprintBoundary() | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
+| `List<Coordinate>` | GetFootprintBoundary(`DateTime` time, `Int32` numPoints = 60) | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
+| `Double` | GetFootprintRadians() | Calculates the visibility radius (radians) of the satellite by which any distances from this position less than the  radius are able to see this position | 
+| `TopocentricObservation` | LookAt(`Coordinate` to, `Nullable<DateTime>` time = null) | Calculates the look angles between this coordinate and target | 
+| `String` | ToDegreesMinutesSeconds() | Converts this position to it's Degrees-Minutes-Seconds (DMS) representation, disregarding altitude | 
+| `EciCoordinate` | ToEci(`DateTime` dt) | Converts this position to an ECI one | 
+| `GeodeticCoordinate` | ToGeodetic() | Converts this position to a geodetic one | 
+| `String` | ToMaidenhead(`MaidenheadPrecision` precision = FiveKilometers, `MaidenheadStandard` standard = AaToXx) | Converts this position to it's Maidenhead Locator System representation, disregarding altitude | 
+| `String` | ToMaidenhead(`Int32` pairCount, `MaidenheadStandard` standard = AaToXx) | Converts this position to it's Maidenhead Locator System representation, disregarding altitude | 
+| `Vector3` | ToSphericalEcef() | Converts this position to an ECEF one, assuming a spherical earth | 
+
+
+## `EciCoordinate`
+
+Stores an Earth-centered inertial position for a particular time
+```csharp
+public class SGPdotNET.CoordinateSystem.EciCoordinate
+    : Coordinate
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Vector3` | Position | The position component of the coordinate | 
+| `DateTime` | Time | The time component of the coordinate | 
+| `Vector3` | Velocity | The velocity component of the coordinate | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Boolean` | Equals(`Object` obj) |  | 
+| `Int32` | GetHashCode() |  | 
+| `EciCoordinate` | ToEci(`DateTime` dt) |  | 
+| `GeodeticCoordinate` | ToGeodetic() | Converts this ECI position to a geodetic one | 
+| `String` | ToString() |  | 
+
+
+## `GeodeticCoordinate`
+
+Stores a geodetic location
+```csharp
+public class SGPdotNET.CoordinateSystem.GeodeticCoordinate
+    : Coordinate
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Double` | Altitude | Altitude in kilometers | 
+| `Angle` | Latitude | Latitude, where -PI &lt;= latitude (radians) &lt; PI | 
+| `Angle` | Longitude | Longitude, where -PI/2 &lt;= latitude (radians) &lt; PI/2 | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Boolean` | Equals(`Object` obj) |  | 
+| `Boolean` | Equals(`GeodeticCoordinate` other) |  | 
+| `Int32` | GetHashCode() |  | 
+| `EciCoordinate` | ToEci(`DateTime` dt) | Converts this geodetic position to an ECI one | 
+| `GeodeticCoordinate` | ToGeodetic() |  | 
+| `String` | ToString() |  | 
+
+
+## `MaidenheadPrecision`
+
+Defines the avilable granularities for the conversion to the Maidenhead system
+```csharp
+public enum SGPdotNET.CoordinateSystem.MaidenheadPrecision
+    : Enum, IComparable, IFormattable, IConvertible
+
+```
+
+Enum
+
+| Value | Name | Summary | 
+| --- | --- | --- | 
+| `0` | ThousandKilometers | One pair, accurate to 1111.2 kilometers | 
+| `1` | HunderedKilometers | Two pairs, accurate to 111.12 kilometers | 
+| `2` | FiveKilometers | Three pairs, accurate to 4.630 kilometers | 
+| `3` | FiveHundredMeters | Four pairs, accurate to 463 meters | 
+| `4` | TwentyMeters | Five pairs, accurate to 19.2917 meters | 
+| `5` | TwoMeters | Six pairs, accurate to 1.9292 meters | 
+
+
+## `MaidenheadStandard`
+
+Defines the available standards for converting the 5th pair of the Maidenhead Locator System
+```csharp
+public enum SGPdotNET.CoordinateSystem.MaidenheadStandard
+    : Enum, IComparable, IFormattable, IConvertible
+
+```
+
+Enum
+
+| Value | Name | Summary | 
+| --- | --- | --- | 
+| `0` | AaToXx | The standard where the 5th pair ranges from AA to XX | 
+| `1` | AaToYy | The standard where the 5th pair ranges from AA to YY | 
+
+
