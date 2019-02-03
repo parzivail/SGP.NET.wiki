@@ -31,6 +31,7 @@
 
 - [`CachingRemoteTleProvider`](SGPdotNET.TLE#cachingremotetleprovider)
 - [`ITleProvider`](SGPdotNET.TLE#itleprovider)
+- [`LocalTleProvider`](SGPdotNET.TLE#localtleprovider)
 - [`RemoteTleProvider`](SGPdotNET.TLE#remotetleprovider)
 - [`Tle`](SGPdotNET.TLE#tle)
 

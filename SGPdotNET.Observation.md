@@ -20,6 +20,7 @@ Methods
 | `Double` | GetDopplerShift(`Satellite` satellite, `Double` inputFrequency) | Predicts the doppler shift of the satellite relative to the ground station, in Hz | 
 | `Boolean` | IsVisible(`Coordinate` pos, `Angle` minElevation) | Tests whether or not a satellite is above a specified elevation | 
 | `List<SatelliteObservation>` | Observe(`Satellite` satellite, `DateTime` start, `DateTime` end, `TimeSpan` deltaTime) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
+| `TopocentricObservation` | Observe(`Satellite` satellite, `DateTime` time) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
 
 
 ## `Satellite`

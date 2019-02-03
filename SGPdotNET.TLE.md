@@ -27,6 +27,24 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `Tle` | GetTle(`Int32` satelliteId) | Queries the source and retrieves a two-line set for the specified satellite | 
+| `Dictionary<Int32, Tle>` | GetTles() | Queries the source and retrieves all two-line sets | 
+
+
+## `LocalTleProvider`
+
+Provides a class to retrieve TLEs from a remote network resource
+```csharp
+public class SGPdotNET.TLE.LocalTleProvider
+    : ITleProvider
+
+```
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Tle` | GetTle(`Int32` satelliteId) |  | 
+| `Dictionary<Int32, Tle>` | GetTles() |  | 
 
 
 ## `RemoteTleProvider`

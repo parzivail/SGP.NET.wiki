@@ -20,6 +20,7 @@ Methods
 | --- | --- | --- | 
 | `Boolean` | Equals(`Object` obj) |  | 
 | `Int32` | GetHashCode() |  | 
+| `String` | ToString() |  | 
 
 
 Static Fields
