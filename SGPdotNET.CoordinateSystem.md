@@ -10,12 +10,12 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Angle` | AngleTo(`Coordinate` to) | Calculates the Great Circle distance as an angle to another geodetic coordinate | 
 | `Double` | DistanceTo(`Coordinate` to) | Calculates the Great Circle distance (km) to another coordinate | 
-| `Double` | DistanceToRadians(`Coordinate` to) | Calculates the Great Circle distance (radians) to another geodetic coordinate | 
 | `Double` | GetFootprint() | Calculates the visibility radius (km) of the satellite by which any distances from this position less than the  radius are able to see this position | 
+| `Angle` | GetFootprintAngle() | Calculates the visibility radius (radians) of the satellite by which any distances from this position less than the  radius are able to see this position | 
 | `List<Coordinate>` | GetFootprintBoundary() | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
 | `List<Coordinate>` | GetFootprintBoundary(`DateTime` time, `Int32` numPoints = 60) | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
-| `Double` | GetFootprintRadians() | Calculates the visibility radius (radians) of the satellite by which any distances from this position less than the  radius are able to see this position | 
 | `TopocentricObservation` | LookAt(`Coordinate` to, `Nullable<DateTime>` time = null) | Calculates the look angles between this coordinate and target | 
 | `String` | ToDegreesMinutesSeconds() | Converts this position to it's Degrees-Minutes-Seconds (DMS) representation, disregarding altitude | 
 | `EciCoordinate` | ToEci(`DateTime` dt) | Converts this position to an ECI one | 
