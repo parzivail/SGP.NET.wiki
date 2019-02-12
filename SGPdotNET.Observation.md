@@ -17,10 +17,26 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Double` | GetDopplerShift(`Satellite` satellite, `Double` inputFrequency) | Predicts the doppler shift of the satellite relative to the ground station, in Hz | 
 | `Boolean` | IsVisible(`Coordinate` pos, `Angle` minElevation) | Tests whether or not a satellite is above a specified elevation | 
-| `List<SatelliteObservation>` | Observe(`Satellite` satellite, `DateTime` start, `DateTime` end, `TimeSpan` deltaTime) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
+| `List<SatelliteVisibilityPeriod>` | Observe(`Satellite` satellite, `DateTime` start, `DateTime` end, `TimeSpan` deltaTime) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
 | `TopocentricObservation` | Observe(`Satellite` satellite, `DateTime` time) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
+
+
+## `RelativeDirection`
+
+```csharp
+public enum SGPdotNET.Observation.RelativeDirection
+    : Enum, IComparable, IFormattable, IConvertible
+
+```
+
+Enum
+
+| Value | Name | Summary | 
+| --- | --- | --- | 
+| `0` | Approaching |  | 
+| `1` | Fixed |  | 
+| `2` | Receding |  | 
 
 
 ## `Satellite`
@@ -48,11 +64,11 @@ Methods
 | `EciCoordinate` | Predict(`DateTime` time) | Predicts the satellite's real-time location | 
 
 
-## `SatelliteObservation`
+## `SatelliteVisibilityPeriod`
 
-Stores a satellite observation
+Stores a period during which a satellite is visible to a ground station
 ```csharp
-public class SGPdotNET.Observation.SatelliteObservation
+public class SGPdotNET.Observation.SatelliteVisibilityPeriod
 
 ```
 
@@ -68,6 +84,14 @@ Properties
 | `Angle` | StartAzimuth | The azimuth at the start of the observation | 
 
 
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Boolean` | Equals(`Object` obj) |  | 
+| `Int32` | GetHashCode() |  | 
+
+
 ## `TopocentricObservation`
 
 Stores a topocentric location (azimuth, elevation, range and range rate).
@@ -80,10 +104,12 @@ Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Angle` | Azimuth | Azimuth | 
-| `Angle` | Elevation | Elevation | 
-| `Double` | Range | Range in kilometers | 
-| `Double` | RangeRate | Range rate in kilometers/second | 
+| `Angle` | Azimuth | Azimuth relative to the observer | 
+| `RelativeDirection` | Direction | Direction relative to the observer | 
+| `Angle` | Elevation | Elevation relative to the observer | 
+| `Double` | Range | Range relative to the observer, in kilometers | 
+| `Double` | RangeRate | Range rate relative to the observer, in kilometers/second | 
+| `Double` | SignalDelay | Time for an ideal radio signal to travel the distance between the observer and the satellite, in seconds | 
 
 
 Methods
@@ -92,6 +118,7 @@ Methods
 | --- | --- | --- | 
 | `Boolean` | Equals(`Object` obj) |  | 
 | `Boolean` | Equals(`TopocentricObservation` other) |  | 
+| `Double` | GetDopplerShift(`Double` inputFrequency) | Predicts the doppler shift of the satellite relative to the observer, in Hz | 
 | `Int32` | GetHashCode() |  | 
 | `String` | ToString() |  | 
 

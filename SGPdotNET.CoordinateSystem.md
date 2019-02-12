@@ -68,8 +68,8 @@ Properties
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `Double` | Altitude | Altitude in kilometers | 
-| `Angle` | Latitude | Latitude, where -PI &lt;= latitude (radians) &lt; PI | 
-| `Angle` | Longitude | Longitude, where -PI/2 &lt;= latitude (radians) &lt; PI/2 | 
+| `Angle` | Latitude | Latitude, where -PI/2 (South Pole) &lt;= latitude (radians) &lt; PI/2 (North Pole) | 
+| `Angle` | Longitude | Longitude, where -PI &lt;= longitude (radians) &lt; PI | 
 
 
 Methods

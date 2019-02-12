@@ -82,6 +82,7 @@ Static Fields
 | `Double` | EpochJan112H2000 | Jan 1.5 2000 = Jan 1 2000 12h UTC | 
 | `Double` | HoursPerDay | The number of hours per day | 
 | `Double` | KmPerAu | Also called Au | 
+| `Double` | MetersPerKilometer | The number of meters in a kilometer | 
 | `Double` | MinutesPerDay | The number of minutes per day | 
 | `Double` | MinutesPerDegree | The number of minutes per degree | 
 | `Double` | Q0 | Q-zero propogation constant | 

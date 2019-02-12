@@ -17,8 +17,9 @@
 ## [SGPdotNET.Observation](SGPdotNET.Observation)
 
 - [`GroundStation`](SGPdotNET.Observation#groundstation)
+- [`RelativeDirection`](SGPdotNET.Observation#relativedirection)
 - [`Satellite`](SGPdotNET.Observation#satellite)
-- [`SatelliteObservation`](SGPdotNET.Observation#satelliteobservation)
+- [`SatelliteVisibilityPeriod`](SGPdotNET.Observation#satellitevisibilityperiod)
 - [`TopocentricObservation`](SGPdotNET.Observation#topocentricobservation)
 
 ## [SGPdotNET.Propogation](SGPdotNET.Propogation)
