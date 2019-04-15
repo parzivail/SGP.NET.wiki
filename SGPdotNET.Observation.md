@@ -17,6 +17,9 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Boolean` | Equals(`GroundStation` other) |  | 
+| `Boolean` | Equals(`Object` obj) |  | 
+| `Int32` | GetHashCode() |  | 
 | `Boolean` | IsVisible(`Coordinate` pos, `Angle` minElevation) | Tests whether or not a satellite is above a specified elevation | 
 | `List<SatelliteVisibilityPeriod>` | Observe(`Satellite` satellite, `DateTime` start, `DateTime` end, `TimeSpan` deltaTime) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
 | `TopocentricObservation` | Observe(`Satellite` satellite, `DateTime` time) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
@@ -24,6 +27,7 @@ Methods
 
 ## `RelativeDirection`
 
+Defines a direction of movement relative to a ground station
 ```csharp
 public enum SGPdotNET.Observation.RelativeDirection
     : Enum, IComparable, IFormattable, IConvertible
@@ -34,9 +38,9 @@ Enum
 
 | Value | Name | Summary | 
 | --- | --- | --- | 
-| `0` | Approaching |  | 
-| `1` | Fixed |  | 
-| `2` | Receding |  | 
+| `0` | Approaching | Moving toward the ground station | 
+| `1` | Fixed | Not moving relative to the ground station | 
+| `2` | Receding | Moving away from the ground station | 
 
 
 ## `Satellite`
@@ -60,6 +64,9 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Boolean` | Equals(`Satellite` other) |  | 
+| `Boolean` | Equals(`Object` obj) |  | 
+| `Int32` | GetHashCode() |  | 
 | `EciCoordinate` | Predict() | Predicts the satellite's real-time location | 
 | `EciCoordinate` | Predict(`DateTime` time) | Predicts the satellite's real-time location | 
 
@@ -88,6 +95,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Boolean` | Equals(`SatelliteVisibilityPeriod` other) |  | 
 | `Boolean` | Equals(`Object` obj) |  | 
 | `Int32` | GetHashCode() |  | 
 
@@ -116,8 +124,8 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Boolean` | Equals(`Object` obj) |  | 
 | `Boolean` | Equals(`TopocentricObservation` other) |  | 
+| `Boolean` | Equals(`Object` obj) |  | 
 | `Double` | GetDopplerShift(`Double` inputFrequency) | Predicts the doppler shift of the satellite relative to the observer, in Hz | 
 | `Int32` | GetHashCode() |  | 
 | `String` | ToString() |  | 

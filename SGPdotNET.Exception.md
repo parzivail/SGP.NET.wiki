@@ -16,11 +16,11 @@ Properties
 | `Vector3` | Velocity | Velocity of the satellite at time | 
 
 
-## `SatelliteException`
+## `SatellitePropagationException`
 
-Exception thrown by the propagator during initialization when a satellite has erroneous values
+Exception thrown by the propagator when a satellite has erroneous values
 ```csharp
-public class SGPdotNET.Exception.SatelliteException
+public class SGPdotNET.Exception.SatellitePropagationException
     : Exception, ISerializable, _Exception
 
 ```

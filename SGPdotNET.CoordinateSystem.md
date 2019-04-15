@@ -10,19 +10,30 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Angle` | AngleTo(`Coordinate` to) | Calculates the Great Circle distance as an angle to another geodetic coordinate | 
+| `Angle` | AngleTo(`Coordinate` to) | Calculates the Great Circle distance as an angle to another geodetic coordinate, ignoring altitude | 
+| `Boolean` | CanSee(`Coordinate` other) | Returns true if there is line-of-sight between this coordinate and the supplied one by checking if this coordinate  is within the footprint of the other | 
 | `Double` | DistanceTo(`Coordinate` to) | Calculates the Great Circle distance (km) to another coordinate | 
-| `Double` | GetFootprint() | Calculates the visibility radius (km) of the satellite by which any distances from this position less than the  radius are able to see this position | 
-| `Angle` | GetFootprintAngle() | Calculates the visibility radius (radians) of the satellite by which any distances from this position less than the  radius are able to see this position | 
-| `List<Coordinate>` | GetFootprintBoundary() | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
-| `List<Coordinate>` | GetFootprintBoundary(`DateTime` time, `Int32` numPoints = 60) | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
-| `TopocentricObservation` | LookAt(`Coordinate` to, `Nullable<DateTime>` time = null) | Calculates the look angles between this coordinate and target | 
-| `String` | ToDegreesMinutesSeconds() | Converts this position to it's Degrees-Minutes-Seconds (DMS) representation, disregarding altitude | 
-| `EciCoordinate` | ToEci(`DateTime` dt) | Converts this position to an ECI one | 
-| `GeodeticCoordinate` | ToGeodetic() | Converts this position to a geodetic one | 
-| `String` | ToMaidenhead(`MaidenheadPrecision` precision = FiveKilometers, `MaidenheadStandard` standard = AaToXx) | Converts this position to it's Maidenhead Locator System representation, disregarding altitude | 
-| `String` | ToMaidenhead(`Int32` pairCount, `MaidenheadStandard` standard = AaToXx) | Converts this position to it's Maidenhead Locator System representation, disregarding altitude | 
-| `Vector3` | ToSphericalEcef() | Converts this position to an ECEF one, assuming a spherical earth | 
+| `Boolean` | Equals(`Coordinate` other) |  | 
+| `Boolean` | Equals(`Object` obj) |  | 
+| `Double` | GetFootprint() | Calculates the visibility radius (km) of the satellite by which any distances from this coordinate less than the  radius are able to see this coordinate | 
+| `Angle` | GetFootprintAngle() | Calculates the visibility radius (radians) of the satellite by which any distances from this coordinate less than  the  radius are able to see this coordinate | 
+| `List<GeodeticCoordinate>` | GetFootprintBoundary() | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
+| `List<GeodeticCoordinate>` | GetFootprintBoundary(`DateTime` time, `Int32` numPoints = 60) | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
+| `Int32` | GetHashCode() |  | 
+| `TopocentricObservation` | Observe(`Coordinate` to, `Nullable<DateTime>` time = null) | Calculates the look angles between this coordinate and target | 
+| `String` | ToDegreesMinutesSeconds() | Converts this coordinate to its Degrees-Minutes-Seconds (DMS) representation, disregarding altitude | 
+| `EciCoordinate` | ToEci(`DateTime` dt) | Converts this coordinate to an ECI one | 
+| `GeodeticCoordinate` | ToGeodetic() | Converts this coordinate to a geodetic one | 
+| `String` | ToMaidenhead(`MaidenheadPrecision` precision = FiveKilometers, `MaidenheadStandard` standard = AaToXx) | Converts this coordinate to its Maidenhead Locator System representation, disregarding altitude | 
+| `Vector3` | ToSphericalEcef() | Converts this coordinate to an ECEF one, assuming a spherical earth | 
+
+
+Static Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Coordinate` | NorthPole | A coordinate that represents the geographic North Pole | 
+| `Coordinate` | SouthPole | A coordinate that represents the geographic South Pole | 
 
 
 ## `EciCoordinate`
@@ -47,6 +58,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Boolean` | Equals(`EciCoordinate` other) |  | 
 | `Boolean` | Equals(`Object` obj) |  | 
 | `Int32` | GetHashCode() |  | 
 | `EciCoordinate` | ToEci(`DateTime` dt) |  | 

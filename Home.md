@@ -11,7 +11,7 @@
 ## [SGPdotNET.Exception](SGPdotNET.Exception)
 
 - [`DecayedException`](SGPdotNET.Exception#decayedexception)
-- [`SatelliteException`](SGPdotNET.Exception#satelliteexception)
+- [`SatellitePropagationException`](SGPdotNET.Exception#satellitepropagationexception)
 - [`TleException`](SGPdotNET.Exception#tleexception)
 
 ## [SGPdotNET.Observation](SGPdotNET.Observation)

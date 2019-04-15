@@ -30,6 +30,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Boolean` | Equals(`Orbit` other) |  | 
 | `Boolean` | Equals(`Object` obj) |  | 
 | `Int32` | GetHashCode() |  | 
 

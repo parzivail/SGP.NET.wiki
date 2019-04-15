@@ -108,6 +108,9 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Boolean` | Equals(`Tle` other) |  | 
+| `Boolean` | Equals(`Object` obj) |  | 
+| `Int32` | GetHashCode() |  | 
 | `String` | ToString() |  | 
 
 

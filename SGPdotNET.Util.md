@@ -80,6 +80,7 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `Double` | Dot(`Vector3` vec) | Calculates the dot product of this vector and another | 
+| `Boolean` | Equals(`Vector3` other) |  | 
 | `Boolean` | Equals(`Object` obj) |  | 
 | `Int32` | GetHashCode() |  | 
 | `String` | ToString() |  | 
