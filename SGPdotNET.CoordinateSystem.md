@@ -17,8 +17,7 @@ Methods
 | `Boolean` | Equals(`Object` obj) |  | 
 | `Double` | GetFootprint() | Calculates the visibility radius (km) of the satellite by which any distances from this coordinate less than the  radius are able to see this coordinate | 
 | `Angle` | GetFootprintAngle() | Calculates the visibility radius (radians) of the satellite by which any distances from this coordinate less than  the  radius are able to see this coordinate | 
-| `List<GeodeticCoordinate>` | GetFootprintBoundary() | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
-| `List<GeodeticCoordinate>` | GetFootprintBoundary(`DateTime` time, `Int32` numPoints = 60) | Gets a list of geodetic coordinates which define the bounds of the visibility footprint | 
+| `List<GeodeticCoordinate>` | GetFootprintBoundary(`Int32` numPoints = 60) | Gets a list of geodetic coordinates which define the bounds of the visibility footprint at a specific time | 
 | `Int32` | GetHashCode() |  | 
 | `TopocentricObservation` | Observe(`Coordinate` to, `Nullable<DateTime>` time = null) | Calculates the look angles between this coordinate and target | 
 | `String` | ToDegreesMinutesSeconds() | Converts this coordinate to its Degrees-Minutes-Seconds (DMS) representation, disregarding altitude | 

@@ -39,6 +39,15 @@ public class SGPdotNET.Util.AngleDegrees
 
 ```
 
+## `AngleRadians`
+
+Stores an angle, specified in radians and backed in radians. Used for explicit casting.
+```csharp
+public class SGPdotNET.Util.AngleRadians
+    : Angle
+
+```
+
 ## `TimeExtensions`
 
 Adds extension methods to the `System.DateTime` class that are useful for astronomical calculations

@@ -11,7 +11,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Dictionary<Int32, Tle>` | FetchNewTles() |  | 
+| `Task<Dictionary<Int32, Tle>>` | FetchNewTles() |  | 
 
 
 ## `ITleProvider`
@@ -69,9 +69,11 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Dictionary<Int32, Tle>` | FetchNewTles() |  | 
+| `Task<Dictionary<Int32, Tle>>` | FetchNewTles() |  | 
 | `Tle` | GetTle(`Int32` satelliteId) | Queries the cache (updating if needed) and retrieves a two-line set for the specified satellite | 
+| `Task<Tle>` | GetTleAsync(`Int32` satelliteId) | Queries the cache (updating if needed) and retrieves a two-line set for the specified satellite | 
 | `Dictionary<Int32, Tle>` | GetTles() | Queries the cache (updating if needed) and retrieves a two-line sets for all remote satellites | 
+| `Task<Dictionary<Int32, Tle>>` | GetTlesAsync() | Queries the cache (updating if needed) and retrieves a two-line sets for all remote satellites | 
 
 
 ## `Tle`

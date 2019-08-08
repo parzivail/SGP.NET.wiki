@@ -21,8 +21,8 @@ Methods
 | `Boolean` | Equals(`Object` obj) |  | 
 | `Int32` | GetHashCode() |  | 
 | `Boolean` | IsVisible(`Coordinate` pos, `Angle` minElevation) | Tests whether or not a satellite is above a specified elevation | 
-| `List<SatelliteVisibilityPeriod>` | Observe(`Satellite` satellite, `DateTime` start, `DateTime` end, `TimeSpan` deltaTime) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
-| `TopocentricObservation` | Observe(`Satellite` satellite, `DateTime` time) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at or after the start parameter | 
+| `List<SatelliteVisibilityPeriod>` | Observe(`Satellite` satellite, `DateTime` start, `DateTime` end, `TimeSpan` deltaTime, `Boolean` includeIntrerrupted = False) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at, after, or optionally before (see  ``) the start parameter | 
+| `TopocentricObservation` | Observe(`Satellite` satellite, `DateTime` time) | Creates a list of all of the predicted observations within the specified time period, such that an AOS for the  satellite from this ground station is seen at, after, or optionally before (see  ``) the start parameter | 
 
 
 ## `RelativeDirection`
@@ -84,11 +84,10 @@ Properties
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `DateTime` | End | The end time of the observation | 
-| `Angle` | EndAzimuth | The azimuth at the end of the observation | 
 | `Angle` | MaxElevation | The max elevation reached during observation | 
+| `Coordinate` | ReferencePosition | The position from which the satellite was observed to generate this observation | 
 | `Satellite` | Satellite | The satellite that is being observed | 
 | `DateTime` | Start | The start time of the observation | 
-| `Angle` | StartAzimuth | The azimuth at the start of the observation | 
 
 
 Methods
@@ -117,6 +116,7 @@ Properties
 | `Angle` | Elevation | Elevation relative to the observer | 
 | `Double` | Range | Range relative to the observer, in kilometers | 
 | `Double` | RangeRate | Range rate relative to the observer, in kilometers/second | 
+| `Coordinate` | ReferencePosition | The position from which the satellite was observed to generate this observation | 
 | `Double` | SignalDelay | Time for an ideal radio signal to travel the distance between the observer and the satellite, in seconds | 
 
 

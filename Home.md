@@ -40,6 +40,7 @@
 
 - [`Angle`](SGPdotNET.Util#angle)
 - [`AngleDegrees`](SGPdotNET.Util#angledegrees)
+- [`AngleRadians`](SGPdotNET.Util#angleradians)
 - [`TimeExtensions`](SGPdotNET.Util#timeextensions)
 - [`Vector3`](SGPdotNET.Util#vector3)
 
