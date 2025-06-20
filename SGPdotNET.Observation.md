@@ -69,6 +69,7 @@ Methods
 | `Int32` | GetHashCode() |  | 
 | `EciCoordinate` | Predict() | Predicts the satellite's real-time location | 
 | `EciCoordinate` | Predict(`DateTime` time) | Predicts the satellite's real-time location | 
+| `bool` | IsGeostationary(`Angle?` maxInclination, `double` maxEccentricity, `double` maxMeanMotion) | Determines if the satellite is geostationary, based on the given thresholds |
 
 
 ## `SatelliteVisibilityPeriod`
